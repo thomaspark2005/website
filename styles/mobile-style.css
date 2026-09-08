@@ -1,0 +1,368 @@
+/* Thanks to w3schools for CSS Responsive Websites, even though it made me freak out initally: https://www.w3schools.com/css/css_rwd_mediaqueries.asp */
+
+/* Between a width of ~800px to 1000px, the feature content box looks weird, so I'm adding this little rule here */
+/* Can use this as a "tablet" size */
+@media only screen and (max-width:800px) {
+    div.feature-content {
+        max-width: 100%;
+    }
+
+    div.small-feature {
+        justify-content: flex-start;
+    }
+
+    div.small-feature img {
+        width: 100%;
+        margin-top: 15px;
+        margin-bottom: 5px;
+    }
+}
+
+/* for gallery */
+@media only screen and (min-width: 600px) and (max-width: 1000px) {
+    .portfolio-gallery-container {
+        margin: 0px 0px 5% 0px !important;
+    }
+
+    .portfolio-gallery-container img {
+        height: 250px !important;
+    }
+}
+
+/* For mobile */
+@media only screen and (max-width:1000px) {
+
+    /* Flexbox wrapping */
+    .fflat {
+        flex-wrap: wrap;
+    }
+
+    /* Dropdown menu */
+
+    #dropdown-menu {
+        display: inline-flex;
+        position: absolute;
+        overflow: hidden;
+
+        align-items: center;
+
+        z-index: 2;
+
+        top: -100px;
+
+        width: 100%;
+
+        background-color: rgb(49 54 196 / 0.5);
+
+        transition: 0.5s;
+        opacity: 0;
+    }
+
+    #dropdown-menu.toggled {
+        top: 100px;
+        opacity: 1;
+
+    }
+
+    /* Dropdown buttons */
+    #dropdown-buttons {
+        display: inline-flex;
+        width: 90%;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    #dropdown-buttons a {
+        color: white;
+        text-decoration: none;
+        font-size: 1.5em;
+        padding: 5px;
+    }
+
+    /* Menu bar + footer */
+
+    div.menubar,
+    div.footer {
+        width: 90%;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    /* Intro box, small feature image */
+    div.intro-box,
+    div.right-img {
+        flex-wrap: wrap-reverse;
+    }
+
+    /* Mobile hiding and showing */
+
+    /* Stuff that needs to hide */
+    .mobile_hide,
+    .pagebuttons {
+        display: none;
+    }
+
+    /* Stuff that needs to be shown */
+    .mobile_show,
+    .menu-button {
+        display: block;
+    }
+
+    /* Size adjustments */
+
+    .signature-container {
+        max-width: 40%;
+    }
+
+    /* Intro box */
+
+    div.intro-box {
+        justify-content: center;
+    }
+
+    div.intro-box div.text-container {
+        max-width: 100%;
+    }
+
+    .image-carousel {
+        animation:
+            scroll-background 60s linear infinite,
+            fade-in-fade-out 60s linear infinite;
+    }
+
+    /* image carousel overlay length adjustments */
+
+    .image-carousel-overlay {
+        height: 20px;
+        background-size: 25% 100%;
+    }
+
+    /* Features */
+
+    div.big-feature div.feature-content {
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    div.big-feature img {
+        width: 100%;
+    }
+
+    div.small-feature div.feature-content {
+        max-width: 100%;
+    }
+
+    /* Portfolio content */
+
+    .portfolio-gallery {
+        column-count: 1;
+        column-gap: 0;
+        margin: 0px;
+    }
+
+    .portfolio-gallery-container {
+        padding-top: 0px;
+        justify-content: flex-start;
+        /* height: 300px; */
+    }
+
+    .portfolio-gallery-container img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .portfolio-gallery-container h2 {
+        font-size: 1.8em;
+        margin: 0px;
+    }
+
+    /* Project page */
+
+    .project-top-block {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        max-width: 100%;
+    }
+
+    .project-left-block {
+        width: 90%;
+    }
+
+    .project-left-block h2 {
+        margin-top: 5px;
+    }
+
+    .project-right-block,
+    .two-images div,
+    .three-images div {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .two-images div,
+    .three-images div {
+        margin: 20px 0px 20px 0px;
+    }
+
+    .project-right-block {
+        gap: 30px;
+    }
+
+    .center-image img {
+        border-radius: 15px;
+    }
+
+    .make-this-img-less-wide {
+        width: 70% !important;
+    }
+
+    .talking-points,
+    .project-right-block img,
+    .center-image img,
+    .center-image video,
+    .end-of-page-points .talking-points {
+        width: 100%;
+    }
+
+    .block1 {
+        flex-direction: column;
+        padding-top: 0px;
+    }
+
+    .block1-text {
+        width: 100%;
+    }
+
+    .block1-image {
+        max-width: 100%;
+    }
+
+    .indented {
+        text-indent: 1.25em;
+    }
+
+    /* Main */
+
+    div.main {
+        width: 90%;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    /* Footer */
+
+    div.footer {
+        min-height: 400px;
+    }
+
+    div.mobile-footer-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 45%
+    }
+
+    div.footer-links-internal {
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        width: 45%;
+        min-height: 80%;
+    }
+
+    div.contact-links,
+    div.footer-links-external {
+        width: 80%
+    }
+
+    div.footer-links-external div,
+    div.contact-links div {
+        min-width: 90%;
+    }
+
+    div.contact-links span {
+        font-size: 2.2em
+    }
+
+    div.footer-links-external img,
+    div.contact-links img {
+        max-height: 2.2em;
+    }
+
+    /* marquee img */
+    marquee img {
+        max-width: 75px;
+    }
+
+    /* Font adjustments */
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    h3 {
+        font-size: 1.3em;
+    }
+
+    .main h3 {
+        font-size: 1.6em;
+    }
+
+    p {
+        font-size: 1.1em;
+    }
+
+    li {
+        font-size: 1.1rem;
+    }
+
+    div.footer-links-internal a {
+        font-size: 1.3em;
+        border: 3px solid #6D716C;
+        border-radius: 5px;
+        padding: 15px;
+        width: 60%;
+        text-align: center
+    }
+
+    div.copyright-block * {
+        font-size: 1.2em;
+    }
+
+    /* Email pop up */
+
+    a.email-text {
+        font-size: 1.2em;
+        padding: 10px;
+        border-radius: 20px;
+    }
+
+    div.email-box {
+        width: 90%;
+        height: 25%;
+    }
+
+    div#email-box-box {
+        gap: 2.5%;
+    }
+
+    div.email-box p {
+        max-width: 90%;
+    }
+
+    #email-cancel-button a {
+        font-size: 1.7em;
+    }
+
+    /* For debugging only */
+    /* * {
+        outline: 1px solid red !important;
+    } */
+
+}

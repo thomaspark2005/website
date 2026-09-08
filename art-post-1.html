@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<!-- Thanks to w3schools for help with the viewport -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Recent Doodles Collection</title>
+
+	<!-- CSS files -->
+	<link rel="stylesheet" href="styles/normal-style.css">
+	<link rel="stylesheet" href="styles/mobile-style.css">
+
+	<!-- Credit to Microsoft for literally the best icon ever. For more info: https://support.microsoft.com/en-us/office/get-creative-with-3d-models-ec5feb79-b0af-47f6-a885-151fcc88ac0a-->
+	<link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
+	<link rel="shortcut icon" href="images/favicon/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png" />
+	<meta name="apple-mobile-web-app-title" content="TP Site" />
+	<link rel="manifest" href="images/favicon/site.webmanifest" />
+
+	<!-- Thanks to Google Fonts for the menu and mail icons -->
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close,mail,menu" />
+
+	<!-- Google font embed for Onest -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://F/fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<!-- stuff for email pop up -->
+	<div id="email-box-box" class="flex ftall">
+		<div class="email-box flex ftall">
+			<p>Please don't put my email in spam chains...</p>
+			<a class="email-text">thomaspark2005[at]gmail.com</a>
+		</div>
+		<div id="email-cancel-button" class="flex ftall">
+			<span class="material-symbols-outlined">
+				close
+			</span>
+		</div>
+	</div>
+	<div id="doc-bg"></div>
+
+	<!-- dropdown menu on mobile -->
+
+	<div class="ftall" id="dropdown-menu">
+		<!-- buttons to each page -->
+		<div class="ftall" id="dropdown-buttons">
+			<a href="index.html">Home</a>
+			<a href="portfolio.html">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank">Resume</a>
+			<a href="blog.html">Blog</a>
+		</div>
+	</div>
+
+	<!-- top menu bar -->
+	<div class="menubar flex fflat" id="topMenuBar">
+		<div class="signature-container flex fflat">
+			<img style="max-width: 90%" src="images/not-my-real-signature.png" alt="Thomas Park">
+		</div>
+		<!-- mobile menu burger icon -->
+		<a class="menu-button mobile_show" id="burger">
+			<span class="material-symbols-outlined">menu</span>
+		</a>
+		<!-- buttons to each page -->
+		<div class="pagebuttons flex fflat">
+			<a href="index.html" class="menubutton">Home</a>
+			<a href="portfolio.html" class="menubutton">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank" class="menubutton">Resume</a>
+			<a href="blog.html" class="menubutton">Blog</a>
+		</div>
+	</div>
+
+	<div class="carousel-container">
+		<!-- div that holds the image carousel on each page -->
+		<div class="image-carousel"></div>
+		<!-- fade between carousel and rest of page -->
+		<div class="image-carousel-overlay"></div>
+	</div>
+
+	<!-- main body, as in, where the content is after the carousel -->
+	<div class="main">
+		<h1>Recent Doodles Collection</h1>
+		<p class="areas">September 4, 2026</p>
+		<p class="left-text indented">On the margins on the sides of my notebooks, I love to doodle characters from the
+			series I like or current trends. Over the course of switching over to an iPad for notes, I figured out that
+			I can basically draw anywhere because I can copy and paste the ink onto other pages in Goodnotes. As such,
+			here are some collected snapshots of my doodles that I wanted to share:
+		</p>
+		<div class="flex ftall center-image">
+			<img src="blog/art-post-1/sc-1.jpg" alt="Doodles on a page">
+			<p>Characters that would eventually be used in a CAD tutorial for one of my classes (ME40)</p>
+		</div>
+		<div class="flex ftall center-image">
+			<img src="blog/art-post-1/sc-2.jpg" alt="Doodles on a page">
+			<p>Doctor Eggman not doing so hot</p>
+		</div>
+		<div class="flex ftall center-image">
+			<img src="blog/art-post-1/sc-3.jpg" class="make-this-img-less-wide" alt="Doodles on a page">
+			<p><a href="https://youtu.be/4JkIs37a2JE?si=hCUJ0mfBCsTvyD15" target="_blank">Jamiroquai from the Virtual
+					Insanity music video...</a></p>
+		</div>
+		<div class="flex ftall center-image">
+			<img src="blog/art-post-1/sc-4.jpg" alt="Doodles on a page">
+			<p>
+				<a href="https://www.youtube.com/@georainbolt" target="_blank">Rainbolt</a>
+				appearing on my Geospatial
+				Humanities notes with his classic catchphrase
+			</p>
+		</div>
+		<div class="flex ftall center-image">
+			<img src="blog/art-post-1/sc-5.jpg" alt="Doodles on a page">
+			<p>
+				Doodles that are also concept art for <a href="wip.html">“The Illusion Game”
+					animation</a> I did
+			</p>
+		</div>
+		<div class="flex ftall center-image">
+			<img src="blog/art-post-1/sc-6.jpg" alt="Doodles on a page">
+			<p>
+				Doodles from a professional development day in ENP53 class
+			</p>
+		</div>
+		<div class="flex ftall center-image">
+			<img src="blog/art-post-1/sc-7.jpg" alt="Doodles on a page">
+			<p>
+				The iconic group: Sonic, Tails, Knuckles, Andrew Neiman, and Terence Fletcher
+			</p>
+		</div>
+		<div class="flex ftall center-image">
+			<img src="blog/art-post-1/sc-8.jpg" alt="Doodles on a page">
+			<p>
+				Compiled doodles of Sonic characters from February 2026
+			</p>
+		</div>
+		<div class="flex fflat end-of-page-points top-border">
+			<div class="talking-points">
+				<h2>What I learned/used</h2>
+				<ul>
+					<li>Goodnotes (I mean, I have Procreate too on my iPad, but I really like the pen on Goodnotes a
+						lot...)</li>
+				</ul>
+			</div>
+		</div>
+		<div class="flex fflat back-buttons">
+			<button onclick="scrollToTop()" id="button-to-top">Back to top</button>
+			<a class="button-prev green" href="blog.html">Back to Blog</a>
+		</div>
+	</div>
+
+	<!-- Footer -->
+	<div class="footer flex fflat top-border">
+		<!-- Internal links -->
+		<div class="footer-links-internal flex">
+			<a>Home</a>
+			<a href="portfolio.html">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank">Resume</a>
+			<a href="blog.html">Blog</a>
+		</div>
+		<!-- Mobile footer box for external links -->
+		<div class="flex mobile-footer-box mobile_show">
+			<div class="contact-links flex ftall">
+				<h3>Contact Me</h3>
+				<div class="flex fflat">
+					<a id="mailIconMobile"><span class="material-symbols-outlined">
+							mail
+						</span></a>
+					<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
+							src="images/linkedin-logo.png" alt="Linkedin logo"></a>
+				</div>
+			</div>
+			<div class="footer-links-external flex ftall">
+				<h3>Follow Me</h3>
+				<div class="flex fflat">
+					<a href="https://www.youtube.com/@thomaspark2005" target="_blank"><img src="images/youtube-logo.svg"
+							alt="Youtube logo"></a>
+					<a href="https://github.com/thomaspark2005" target="_blank"><img src="images/github-logo.svg"
+							alt="Github logo"></a>
+				</div>
+			</div>
+		</div>
+		<!-- Regular footer boxes when not on mobile -->
+		<div class="contact-links flex ftall mobile_hide">
+			<h3>Contact Me</h3>
+			<div class="flex fflat">
+				<a id="mailIcon"><span class="material-symbols-outlined">
+						mail
+					</span></a>
+				<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
+						src="images/linkedin-logo.png" alt="Linkedin logo"></a>
+			</div>
+		</div>
+		<div class="footer-links-external flex ftall mobile_hide">
+			<h3>Follow Me</h3>
+			<div class="flex fflat">
+				<a href="https://www.youtube.com/@thomaspark2005" target="_blank"><img src="images/youtube-logo.svg"
+						alt="Youtube logo"></a>
+				<a href="https://github.com/thomaspark2005" target="_blank"><img src="images/github-logo.svg"
+						alt="Github logo"></a>
+			</div>
+		</div>
+	</div>
+	<div class="flex fflat copyright-block">
+		<p>© 2026 Thomas Park</p>
+		<a href="changelog.html">Changelog</a>
+	</div>
+
+	<!-- Script for interactive elements -->
+	<script src="scripts/main-interactives.js" defer></script>
+</body>
+
+</html>

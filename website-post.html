@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<!-- Thanks to w3schools for help with the viewport -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Welcome to my New Website!</title>
+
+	<!-- CSS files -->
+	<link rel="stylesheet" href="styles/normal-style.css">
+	<link rel="stylesheet" href="styles/mobile-style.css">
+
+	<!-- Credit to Microsoft for literally the best icon ever. For more info: https://support.microsoft.com/en-us/office/get-creative-with-3d-models-ec5feb79-b0af-47f6-a885-151fcc88ac0a-->
+	<link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
+	<link rel="shortcut icon" href="images/favicon/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png" />
+	<meta name="apple-mobile-web-app-title" content="TP Site" />
+	<link rel="manifest" href="images/favicon/site.webmanifest" />
+
+	<!-- Thanks to Google Fonts for the menu and mail icons -->
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close,mail,menu" />
+
+	<!-- Google font embed for Onest -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://F/fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<!-- stuff for email pop up -->
+	<div id="email-box-box" class="flex ftall">
+		<div class="email-box flex ftall">
+			<p>Please don't put my email in spam chains...</p>
+			<a class="email-text">thomaspark2005[at]gmail.com</a>
+		</div>
+		<div id="email-cancel-button" class="flex ftall">
+			<span class="material-symbols-outlined">
+				close
+			</span>
+		</div>
+	</div>
+	<div id="doc-bg"></div>
+
+	<!-- dropdown menu on mobile -->
+
+	<div class="ftall" id="dropdown-menu">
+		<!-- buttons to each page -->
+		<div class="ftall" id="dropdown-buttons">
+			<a href="index.html">Home</a>
+			<a href="portfolio.html">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank">Resume</a>
+			<a href="blog.html">Blog</a>
+		</div>
+	</div>
+
+	<!-- top menu bar -->
+	<div class="menubar flex fflat" id="topMenuBar">
+		<div class="signature-container flex fflat">
+			<img style="max-width: 90%" src="images/not-my-real-signature.png" alt="Thomas Park">
+		</div>
+		<!-- mobile menu burger icon -->
+		<a class="menu-button mobile_show" id="burger">
+			<span class="material-symbols-outlined">menu</span>
+		</a>
+		<!-- buttons to each page -->
+		<div class="pagebuttons flex fflat">
+			<a href="index.html" class="menubutton">Home</a>
+			<a href="portfolio.html" class="menubutton">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank" class="menubutton">Resume</a>
+			<a href="blog.html" class="menubutton">Blog</a>
+		</div>
+	</div>
+
+	<div class="carousel-container">
+		<!-- div that holds the image carousel on each page -->
+		<div class="image-carousel"></div>
+		<!-- fade between carousel and rest of page -->
+		<div class="image-carousel-overlay"></div>
+	</div>
+
+	<!-- main body, as in, where the content is after the carousel -->
+	<div class="main">
+		<h1>Welcome to my New Website!</h1>
+		<p class="areas">September 4, 2026</p>
+		<p class="left-text">Hi! If you’re reading this, then welcome to my new website!
+			<br> <br>
+			This project has been under development since
+			February 2026 and was always meant to serve as my portfolio and my personal corner of Internet.
+			I thought I would share the story behind this
+			website and how I programmed it if it interested anyone (employers especially).
+		</p>
+		<div class="top-border left-text">
+			<h2>From Humble Beginnings</h2>
+			<p class="indented">From late 2022 to mid 2024, I actually had a website! During my high school’s computer
+				science class in junior year, we were all tasked to create a website that would showcase our work during
+				this time period (<a href="https://www.massacademy.org/students/" target="_blank">the students still do
+					it</a>). My website was hosted on WPI servers and looked something
+				like this:
+			</p>
+			<div class="flex fflat two-images">
+				<div class="flex ftall">
+					<img src="blog/website-post/old-website-1.png" alt="Old website screenshot 1">
+				</div>
+				<div class="flex ftall">
+					<img src="blog/website-post/old-website-2.png" alt="Old website screenshot 2">
+				</div>
+			</div>
+			<p class="indented">Looking back on it, it looks very simple! It also looks very BIG and EMPTY. I, of
+				course, didn’t know many human factors or UI tricks back then, so the website is sometimes a little bit
+				too much on the eye. Overall though, it’s fun to look through– the best parts are these .gif files I
+				made of myself doing stuff. The idea was to make the website look like an old, zany website with moving
+				parts, like this:
+			</p>
+		</div>
+	</div>
+	<marquee scrollamount="35px">
+		<img src="blog/website-post/physics.gif" alt="Me driving a chair">
+	</marquee>
+	<!-- This is necessary so that the marquee element goes across the entire screen... -->
+	<div class="main">
+		<div class="top-border">
+			<h2>Why make a new one?</h2>
+			<p class="indented left-text">
+				Although I liked my old site, I knew I needed something more professional if I wanted to make my
+				portfolio for potential jobs. So during my sophomore year of college, I took to designing a new one.
+			</p>
+			<div class="top-border">
+				<h2>Why did you build your website from scratch?</h2>
+				<p class="indented left-text">
+					In researching cool portfolios made by fellow classmates to professional UI designers, I saw many of
+					them use Squarespace, Wix, Framer, and other template sites. How many of them were free to use or
+					didn’t
+					need a subscription? Not a lot of them!
+				</p>
+				<p class="indented left-text">
+					Something that Tufts graciously provides is an education plan for Figma. You can actually go from
+					Figma
+					design to a full-fledged website using Figma Sites nowadays. However, Figma Sites, while cool, is
+					also
+					in development, so a lot of things that I wanted to do weren’t built in yet. I knew I also wanted to
+					keep this website around after graduation, so tying the site to an educational plan did not seem to
+					be
+					futureproofed.
+				</p>
+				<p class="indented left-text">
+					Because of those factors, I decided to go the more robust route of building the website myself in
+					the
+					old-fashioned way: using HTML, CSS, and Javascript. I also saw that I could host it for free on my
+					personal Github. While fairly straightforward, I now needed to, you know, code everything…
+				</p>
+			</div>
+			<div class="top-border">
+				<h2>Development</h2>
+				<p class="indented left-text">
+					Despite stopping development on Figma Sites, I did overall design the
+					first draft of the website using it. Here what it looked like in March 2026:
+				</p>
+				<div class="flex ftall center-image">
+					<img src="blog/website-post/figma.png" alt="Figma draft of website">
+					<p>The first draft of the website on Figma Sites</p>
+				</div>
+				<p class="indented left-text">
+					Using a color palette generated from https://coolors.co/, the overall vibe of this site was to be
+					more colorful than other portfolios. The website was also split into areas of interest– design,
+					coding, videography, and, later on, art.
+				</p>
+				<div class="flex fflat block1">
+					<div class="block1-text">
+						<p class="left-text indented">
+							And then, the worst happened: I got busy with school and <a href="portfolio.html">did a few
+								projects</a>. So I put aside
+							the project until the summer.
+						</p>
+					</div>
+					<div class="flex ftall block1-image">
+						<img src="blog/website-post/busy-schoolwork.JPG" alt="Tufts in April 2026">
+						<p>April 2026</p>
+					</div>
+				</div>
+				<div class="flex fflat block1">
+					<div class="block1-text">
+						<p class="left-text indented">
+							And then, the best happened: I got busy with my job in France. Although I sat down one
+							Sunday in the Tufts European Center trying to code it, nothing significant came about. So
+							working on the website was postponed further.
+						</p>
+					</div>
+					<div class="flex ftall block1-image">
+						<img src="blog/website-post/busy-work.JPG" alt="Me in France in May 2026">
+						<p>May 2026</p>
+					</div>
+				</div>
+				<div class="flex fflat block1">
+					<div class="block1-text">
+						<p class="left-text indented">
+							Until now! As I worked at my lifeguarding job recently, I was able to put time into the
+							website like never before. I was watching the waters for 30 minutes, then coding for 30
+							minutes! It was very effective and I also got about <a href="tv-post-1.html">doing another
+								coding project</a> at
+							the same time.
+						</p>
+						<p class="left-text indented">
+							During this second wave of development, the website was redesigned with a new CSS
+							stylesheet,
+							a different arrangement of pages, and a new blog (which you are on right now). As a result,
+							most of the website that you are seeing was built between August 14th and September 5th.
+						</p>
+						<p class="left-text indented">
+							During
+							development I also updated <a href="docs/tdp_resume.pdf">my resume</a> to be more
+							<s>boring</s> AI-friendly, so if anything that was a good use
+							of my break time.
+						</p>
+					</div>
+					<div class="flex ftall block1-image">
+						<img src="blog/website-post/cover.PNG" alt="Concept art for the second version of the website">
+						<p>Concept art for v2 of the website</p>
+					</div>
+				</div>
+				<div class="top-border">
+					<h2>Conclusion</h2>
+					<p class="indented left-text">Making a website as a former CS major (now CS minor btw) was certainly
+						a choice. There were definitely easier ways to do this website, but I also think the decision to
+						code it was good for my soul. For a LinkedIn perspective, it was good to keep my website coding
+						language skills up to date (everything passed the <a href="https://validator.w3.org/"
+							target="_blank">HTML</a> and <a href="https://jigsaw.w3.org/css-validator/"
+							target="_blank">CSS</a> validators, btw). From a
+						designer perspective, well, I didn’t end up using generative
+						AI code for this website, so I can officially put this here:
+					</p>
+					<div class="flex ftall center-image">
+						<img src="blog/website-post/no-ai.png" class="no-drop-shadow"
+							alt="NO GENERATIVE AI USED IN THIS WEBSITE">
+						<p>NO GENERATIVE AI USED!</p>
+					</div>
+					<p class="indented left-text">I hope that I can keep this website for a long time and that the heaps
+						of work I put into it at the beginning will be worth it. This site, after all, will be the place
+						for my future work past 2026! Speaking of, be sure to read future blog posts as they appear
+						here! And, well, if you have any suggestions or tips for updates, I would love to hear them!
+					</p>
+					<p>Thomas Park</p>
+				</div>
+			</div>
+			<div class="top-border">
+				<h2>Photo credits</h2>
+				<ul>
+					<li>Katie Hankinson for sunset portrait in Menthon</li>
+					<li>Briana Chen for photo with Eggman plush</li>
+					<li>Taite Pierson for photo next to TUEC fireplace</li>
+					<li>LinkedIn, Youtube, and Github for their respective logos</li>
+				</ul>
+			</div>
+			<div class="flex fflat end-of-page-points top-border">
+				<div class="talking-points">
+					<h2>What I learned/used</h2>
+					<ul>
+						<li>HTML</li>
+						<li>CSS</li>
+						<li>Javascript</li>
+					</ul>
+				</div>
+				<div class="talking-points">
+					<h2>Shoutouts</h2>
+					<ul>
+						<li>Bug testers</li>
+						<li>You!</li>
+					</ul>
+				</div>
+			</div>
+			<div class="flex fflat back-buttons">
+				<button onclick="scrollToTop()" id="button-to-top">Back to top</button>
+				<a class="button-prev green" href="blog.html">Back to Blog</a>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer -->
+	<div class="footer flex fflat top-border">
+		<!-- Internal links -->
+		<div class="footer-links-internal flex">
+			<a href="index.html">Home</a>
+			<a href="portfolio.html">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank">Resume</a>
+			<a href="blog.html">Blog</a>
+		</div>
+		<!-- Mobile footer box for external links -->
+		<div class="flex mobile-footer-box mobile_show">
+			<div class="contact-links flex ftall">
+				<h3>Contact Me</h3>
+				<div class="flex fflat">
+					<a id="mailIconMobile"><span class="material-symbols-outlined">
+							mail
+						</span></a>
+					<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
+							src="images/linkedin-logo.png" alt="Linkedin logo"></a>
+				</div>
+			</div>
+			<div class="footer-links-external flex ftall">
+				<h3>Follow Me</h3>
+				<div class="flex fflat">
+					<a href="https://www.youtube.com/@thomaspark2005" target="_blank"><img src="images/youtube-logo.svg"
+							alt="Youtube logo"></a>
+					<a href="https://github.com/thomaspark2005" target="_blank"><img src="images/github-logo.svg"
+							alt="Github logo"></a>
+				</div>
+			</div>
+		</div>
+		<!-- Regular footer boxes when not on mobile -->
+		<div class="contact-links flex ftall mobile_hide">
+			<h3>Contact Me</h3>
+			<div class="flex fflat">
+				<a id="mailIcon"><span class="material-symbols-outlined">
+						mail
+					</span></a>
+				<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
+						src="images/linkedin-logo.png" alt="Linkedin logo"></a>
+			</div>
+		</div>
+		<div class="footer-links-external flex ftall mobile_hide">
+			<h3>Follow Me</h3>
+			<div class="flex fflat">
+				<a href="https://www.youtube.com/@thomaspark2005" target="_blank"><img src="images/youtube-logo.svg"
+						alt="Youtube logo"></a>
+				<a href="https://github.com/thomaspark2005" target="_blank"><img src="images/github-logo.svg"
+						alt="Github logo"></a>
+			</div>
+		</div>
+	</div>
+	<div class="flex fflat copyright-block">
+		<p>© 2026 Thomas Park</p>
+		<a href="changelog.html">Changelog</a>
+	</div>
+
+	<!-- Script for interactive elements -->
+	<script src="scripts/main-interactives.js" defer></script>
+</body>
+
+</html>

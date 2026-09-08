@@ -1,0 +1,994 @@
+@charset "UTF-8";
+
+/* Thanks to w3schools for the help with the flexboxes: https://www.w3schools.com/css/css3_flexbox.asp */
+/* Flexbox settings */
+.flex {
+    display: flex;
+}
+
+.fflat {
+    flex-direction: row;
+}
+
+.ftall {
+    flex-direction: column;
+}
+
+/* Imported from elsewhere */
+
+/* Google Fonts menu/mail icon */
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 40
+}
+
+/* burger icon */
+.menu-button span {
+    color: white;
+    font-size: 3em !important;
+    cursor: pointer;
+}
+
+/* Stuff that needs to hide */
+.mobile_show,
+#dropdown-menu {
+    display: none;
+}
+
+/* Menu bar */
+
+.menubar {
+    position: absolute;
+    z-index: 3;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding-left: 10%;
+    padding-right: 10%;
+
+    background-color: #3136C4;
+
+    width: 80%;
+
+    min-height: 100px;
+
+    /* box-shadow: 0px 5px 5px black; */
+}
+
+.signature-container {
+    justify-content: center;
+    max-width: 30%;
+    min-width: 200px;
+}
+
+/* Menu buttons */
+
+.menubutton {
+    background-color: #3136C4;
+
+    font-size: 1.6em;
+
+    border-radius: 15px;
+
+    padding: 15px 25px 15px 25px;
+
+    cursor: pointer;
+}
+
+.pagebuttons {
+    min-width: 500px;
+    justify-content: space-between;
+    width: 60%;
+}
+
+a.menubutton,
+a.button1 {
+    color: white;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+a.menubutton:hover,
+#turn-light-blue:hover {
+    background: #717ff0;
+}
+
+#turn-red:hover {
+    background-color: #EF476F;
+}
+
+#turn-green:hover {
+    background-color: #21A0A0;
+}
+
+#turn-yellow:hover {
+    background-color: #FFBC42;
+}
+
+/* image carousel */
+
+/* carousel container */
+
+.carousel-container {
+    position: relative;
+}
+
+/* carousel itself */
+
+/* TODO: 
+    BOY OH BOY something just likes to mess up at the very end!! 
+    This is supposed to loop seamlessly but because the page can be dynamically resized
+    the image's dimensions don't line up with the pages, so doing 100% or even the 
+    original image's dimensions for the keyframes works. So, it's 11:52pm and I wanted this
+    done last week, so I'm just fading out the background quickly before it jumps.
+
+    PLEASE help if you know how to fix this in an *easy* way...
+*/
+
+.image-carousel {
+    height: 390px;
+    background-color: #F3FCF0;
+    background-image: url(../images/carousel/website-collage.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: repeat-y;
+    opacity: 0.75;
+
+    animation:
+        scroll-background 120s linear infinite,
+        fade-in-fade-out 120s linear infinite;
+}
+
+@keyframes scroll-background {
+    0% {
+        background-position: center 100px;
+    }
+
+    100% {
+        background-position: bottom center;
+    }
+}
+
+@keyframes fade-in-fade-out {
+    0% {
+        opacity: 0;
+    }
+
+    0.5% {
+        opacity: 0.75;
+    }
+
+    99.5% {
+        opacity: 0.75;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Image carousel border */
+
+.image-carousel-overlay {
+    height: 10px;
+    position: absolute;
+
+    bottom: 0;
+    width: 100%;
+
+    z-index: 1;
+
+    background-image: url("../images/my-triangle.png");
+    background-size: 10% 100%;
+    background-position: center;
+    background-repeat: repeat-x;
+}
+
+/* body and main */
+
+body {
+    margin: 0;
+    background-color: #F3FCF0;
+}
+
+div.main {
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+div.top-border {
+    border-top: 2px dotted #6D716C;
+}
+
+/* intro box */
+
+.intro-box {
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 25px;
+}
+
+div.intro-box div.text-container,
+div.changelog * {
+    max-width: 65ch;
+}
+
+/* content boxes */
+
+div.small-feature,
+div.big-feature {
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+/* big feature */
+
+div.big-feature img {
+    width: 90%;
+    aspect-ratio: 16/9;
+    border-radius: 30px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* small feature */
+
+div.small-feature img {
+    width: 45%;
+    aspect-ratio: 4/3;
+    min-width: 275px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* feature content */
+
+div.big-feature div.feature-content {
+    width: 90%;
+    align-items: center;
+}
+
+div.small-feature div.feature-content {
+    max-width: 45%;
+}
+
+.feature-content h2 {
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+/* Portfolio gallery */
+
+/* holds options for displaying gallery */
+.button-holder {
+    width: 25%;
+    min-width: 250px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.button-holder div {
+    gap: 5px;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* check mark icons */
+.button-holder div span {
+    font-size: 2.5em;
+}
+
+/* main gallery container */
+.portfolio-gallery {
+    column-count: 2;
+    column-gap: 5%;
+
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+/* gallery "card" */
+.portfolio-gallery-container {
+    break-inside: avoid;
+
+    flex-direction: column;
+
+    width: 100%;
+    margin: 0px 0px 10% 0px;
+    border: 0px solid transparent;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    align-items: center;
+    background-color: #EF476F;
+    cursor: pointer;
+    transition: 0.5s;
+    transition-timing-function: ease-in-out;
+}
+
+/* special rule for the gallery on the blog page */
+.blog .portfolio-gallery-container {
+    background-color: #21A0A0;
+}
+
+/* activated when the gallery is in list form */
+.portfolio-gallery-container.list-form {
+    margin: 0px 0px 2.5% 0px;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    gap: 2.5%;
+    height: 250px;
+}
+
+/* special rule for text container in list mode */
+.portfolio-gallery-container.list-form .portfolio-text-container {
+    margin: 0px;
+    width: 45%;
+}
+
+/* list mode image */
+.portfolio-gallery-container.list-form img {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 0%;
+}
+
+/* list mode image but the position is centered */
+.portfolio-gallery-container.list-form img.nah-center-it {
+    object-position: 50% 50%;
+}
+
+/* masonry mode text container */
+.portfolio-text-container {
+    width: 90%;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* areas specifically in portfolio cards */
+.portfolio-text-container p.areas {
+    margin-top: 10px;
+    color: black;
+}
+
+/* masonry mode image */
+.portfolio-gallery-container img {
+    max-width: 100%;
+    /* margin: 0% 5% 0% 5%; */
+    object-fit: fill;
+    aspect-ratio: auto;
+}
+
+/* portfolio card h2 */
+.portfolio-gallery-container h2 {
+    font-size: 2.2em;
+    margin: 10px 0px 0px 0px;
+}
+
+/* TODO: Implement fade in, fade out animation when layout changes */
+/* .play-fade-animation {
+    animation-name: fadeInfadeOut;
+    animation-duration: 0.5s;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes fadeInfadeOut {
+    0% {opacity: 1;}
+    50% {opacity: 0;}
+    100% {opacity: 1;}
+} */
+
+/* Project pages */
+
+.project-top-block {
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.project-left-block {
+    background-color: #EF476F;
+    border: 15px solid #EF476F;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+    width: 35%;
+}
+
+.project-left-block div h2 {
+    margin-bottom: 0px;
+}
+
+.project-right-block {
+    align-items: center;
+    width: 60%;
+}
+
+.project-right-block p {
+    max-width: 65ch;
+}
+
+.project-right-block img {
+    width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+.block1 {
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.block1.results-block {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.block1-text {
+    width: 50%;
+}
+
+.block1-image {
+    align-items: center;
+    max-width: 45%;
+}
+
+.block1-image img,
+.two-images div img,
+.three-images div img {
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+img.no-drop-shadow {
+    box-shadow: none !important;
+}
+
+.block1-image.plane-cartoon img {
+    max-width: 75%;
+    border-radius: 0px;
+    box-shadow: none;
+}
+
+.indented {
+    text-indent: 2em;
+}
+
+.talking-points {
+    width: 75%;
+}
+
+.talking-points h3 {
+    margin-top: 0px;
+}
+
+ul li,
+.talking-points ul li,
+.talking-points ol li {
+    margin-bottom: 5px;
+    max-width: 65ch;
+}
+
+.two-images,
+.three-images {
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 20px 0px 20px 0px;
+}
+
+.two-images div {
+    max-width: 47.5%;
+    align-items: center;
+}
+
+.three-images div {
+    max-width: 30%;
+    align-items: center;
+}
+
+
+.end-of-page-points {
+    justify-content: space-between;
+}
+
+.end-of-page-points .talking-points {
+    width: 47.5%;
+}
+
+.center-image {
+    align-items: center;
+    margin: 20px 0px 20px 0px;
+}
+
+.center-image video {
+    width: 75%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+.center-image img {
+    width: 60%;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+.make-this-img-less-wide {
+    width: 20% !important;
+}
+
+.center-image p,
+.block1-image p,
+p.center-text,
+.two-images div p,
+.three-images div p {
+    font-style: italic;
+    text-align: center;
+}
+
+p.left-text,
+div.left-text p {
+    margin-top: 30px;
+    max-width: 65ch;
+}
+
+p.center-text {
+    width: 100%;
+}
+
+.right-text {
+    float: right;
+    max-width: 65ch;
+}
+
+.back-buttons {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0px 20px 0px;
+    gap: 5%;
+}
+
+/* footer */
+
+div.footer {
+    width: 80%;
+    padding-left: 10%;
+    padding-right: 10%;
+    height: 200px;
+
+    justify-content: space-between;
+    align-items: center;
+}
+
+div.mobile-footer-box {
+    width: 80%
+}
+
+/* Footer links */
+
+div.footer-links-internal {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 40%;
+}
+
+div.footer-links-external,
+div.contact-links {
+    justify-content: space-between;
+    align-items: center;
+    width: 20%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    /* border: 5px solid #3136C4;
+    border-radius: 20px; */
+}
+
+div.footer-links-external div,
+div.contact-links div {
+    justify-content: space-between;
+    max-width: 90%;
+    min-width: 65%
+}
+
+/* Footer font */
+
+div.footer-links-internal a {
+    font-size: 1.1em;
+    text-decoration: none;
+    color: #6D716C;
+    cursor: pointer;
+}
+
+div.footer-links-internal a:hover,
+.copyright-block a:hover {
+    text-decoration: underline;
+}
+
+/* Footer icons */
+
+div.footer-links-external img,
+div.contact-links img {
+    max-height: 2.2em;
+}
+
+div.contact-links span {
+    font-size: 2.2em;
+    cursor: pointer;
+}
+
+/* Copyright footer */
+
+.copyright-block {
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+
+    margin-bottom: 20px;
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.copyright-block * {
+    color: #6D716C;
+    font-size: 1.1em;
+    text-decoration: none;
+}
+
+/* buttons */
+
+a.button1 {
+    max-width: fit-content;
+
+    display: block;
+
+    font-size: 1.4em;
+
+    border-radius: 15px;
+
+    padding: 15px 30px 15px 30px;
+
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #3136C4;
+}
+
+a.menubutton,
+a.button1,
+#button-to-top,
+a.button-prev {
+    color: white;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+
+#button-to-top {
+    max-width: fit-content;
+    font-size: 1.4em;
+
+    border: none;
+    border-radius: 15px;
+    padding: 15px 30px 15px 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    background-color: #3136C4;
+
+    cursor: pointer;
+
+}
+
+a.button-prev {
+    max-width: fit-content;
+    display: block;
+
+    font-size: 1.4em;
+
+    border-radius: 15px;
+
+    padding: 15px 30px 15px 30px;
+
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+
+/* Button colors */
+
+.red {
+    background-color: #EF476F;
+}
+
+.green {
+    background-color: #21A0A0;
+}
+
+.yellow {
+    background-color: #FFBC42;
+}
+
+.white {
+    background-color: white;
+}
+
+a.white {
+    color: black;
+    border: 2px solid black;
+}
+
+/* Button animations */
+
+a.button1:hover,
+#button-to-top:hover,
+a.button-prev:hover {
+    /* font-size: 1.6em; */
+    transform: scale(1.1);
+    padding-left: 35px;
+    padding-right: 35px;
+}
+
+/* Email pop up */
+
+a.email-text {
+    color: white;
+    font-size: 2.5em;
+
+    background-color: #3136C4;
+
+    padding: 20px;
+
+    border: 10px solid #3136C4;
+    border-radius: 30px;
+}
+
+div.email-box {
+    justify-content: center;
+    align-items: center;
+
+    background-color: #F3FCF0;
+    width: 50%;
+    height: 30%;
+    border-radius: 15px;
+}
+
+div#email-box-box {
+    justify-content: center;
+    gap: 5%;
+    align-items: center;
+
+    position: fixed;
+    overflow: hidden;
+
+    left: 0;
+    bottom: 100%;
+    width: 100%;
+    height: 100%;
+
+    z-index: 5;
+
+    transition: 0.5s;
+}
+
+#email-cancel-button {
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#email-cancel-button span {
+    font-size: 2em;
+}
+
+div#doc-bg {
+    position: fixed;
+    overflow: hidden;
+
+    left: 0;
+    bottom: 100%;
+    width: 100%;
+    height: 100%;
+
+    z-index: 4;
+
+    background-color: black;
+    opacity: 0;
+
+    transition: 0.4s;
+}
+
+/* font styling */
+
+a,
+button,
+p,
+li,
+h1,
+h2,
+h3 {
+    font-family: "Onest", sans-serif;
+    color: black;
+}
+
+h1 {
+    font-size: 3em;
+}
+
+h1.title-header {
+    margin-top: 5%;
+}
+
+h1.h1-no-bot-margin {
+    margin-bottom: 0;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.main h3 {
+    font-size: 2em;
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.2em;
+}
+
+li {
+    font-size: 1.2rem;
+}
+
+p.areas {
+    font-style: italic;
+    font-size: 1.1em;
+    color: #6D716C;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+/* image styling */
+
+.circle-image {
+    border-radius: 50%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* for marquee element on website-post page */
+marquee img {
+    max-width: 150px;
+    border-radius: 15px;
+}
+
+/* For big ahh displays */
+@media only screen and (min-width:1920px) {
+    h1 {
+        font-size: 3.6em;
+    }
+
+    h2 {
+        font-size: 2.8em;
+    }
+
+    h3 {
+        font-size: 2em;
+    }
+
+    p {
+        font-size: 1.5em;
+    }
+
+    p.areas {
+        font-size: 1.35em;
+    }
+
+    li {
+        font-size: 1.5rem;
+    }
+
+    .menubar {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .menubutton {
+        font-size: 2.25em;
+
+        border-radius: 20px;
+
+        padding: 20px 30px 20px 30px;
+    }
+
+    .image-carousel {
+        height: 590px;
+    }
+
+    @keyframes scroll-background {
+        0% {
+            background-position: center 160px;
+        }
+
+        100% {
+            background-position: bottom center;
+        }
+    }
+
+    div.big-feature img {
+        width: 80%;
+    }
+
+    a.button1 {
+        font-size: 2em;
+
+        border-radius: 15px;
+
+        padding: 20px 40px 20px 40px;
+    }
+
+    #button-to-top,
+    a.button-prev {
+        font-size: 1.8em;
+    }
+
+    a.button1:hover,
+    #button-to-top:hover,
+    a.button-prev:hover {
+        transform: scale(1.2);
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .portfolio-gallery {
+        column-count: 3;
+        column-gap: 5%;
+
+        width: 100%;
+        margin-bottom: 50px;
+    }
+
+    .portfolio-gallery-container.list-form {
+        width: 80%;
+        margin-left: 10%;
+    }
+
+    div.footer {
+        margin-bottom: 40px;
+    }
+
+    div.footer-links-internal a {
+        font-size: 1.6em;
+    }
+
+    div.footer-links-external img,
+    div.contact-links img {
+        max-height: 3em;
+    }
+
+    div.contact-links span {
+        font-size: 3em;
+    }
+}

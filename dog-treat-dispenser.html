@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<!-- Thanks to w3schools for help with the viewport -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Dog Treat Dispenser</title>
+
+	<!-- CSS files -->
+	<link rel="stylesheet" href="styles/normal-style.css">
+	<link rel="stylesheet" href="styles/mobile-style.css">
+
+	<!-- Credit to Microsoft for literally the best icon ever. For more info: https://support.microsoft.com/en-us/office/get-creative-with-3d-models-ec5feb79-b0af-47f6-a885-151fcc88ac0a-->
+	<link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
+	<link rel="shortcut icon" href="images/favicon/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png" />
+	<meta name="apple-mobile-web-app-title" content="TP Site" />
+	<link rel="manifest" href="images/favicon/site.webmanifest" />
+
+	<!-- Thanks to Google Fonts for the menu and mail icons -->
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close,mail,menu" />
+
+	<!-- Google font embed for Onest -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://F/fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<!-- stuff for email pop up -->
+	<div id="email-box-box" class="flex ftall">
+		<div class="email-box flex ftall">
+			<p>Please don't put my email in spam chains...</p>
+			<a class="email-text">thomaspark2005[at]gmail.com</a>
+		</div>
+		<div id="email-cancel-button" class="flex ftall">
+			<span class="material-symbols-outlined">
+				close
+			</span>
+		</div>
+	</div>
+	<div id="doc-bg"></div>
+
+	<!-- dropdown menu on mobile -->
+
+	<div class="ftall" id="dropdown-menu">
+		<!-- buttons to each page -->
+		<div class="ftall" id="dropdown-buttons">
+			<a href="index.html">Home</a>
+			<a href="portfolio.html">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank">Resume</a>
+			<a href="blog.html">Blog</a>
+		</div>
+	</div>
+
+	<!-- top menu bar -->
+	<div class="menubar flex fflat" id="topMenuBar">
+		<div class="signature-container flex fflat">
+			<img style="max-width: 90%" src="images/not-my-real-signature.png" alt="Thomas Park">
+		</div>
+		<!-- mobile menu burger icon -->
+		<a class="menu-button mobile_show" id="burger">
+			<span class="material-symbols-outlined">menu</span>
+		</a>
+		<!-- buttons to each page -->
+		<div class="pagebuttons flex fflat">
+			<a href="index.html" class="menubutton">Home</a>
+			<a href="portfolio.html" class="menubutton">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank" class="menubutton">Resume</a>
+			<a href="blog.html" class="menubutton">Blog</a>
+		</div>
+	</div>
+
+	<div class="carousel-container">
+		<!-- div that holds the image carousel on each page -->
+		<div class="image-carousel"></div>
+		<!-- fade between carousel and rest of page -->
+		<div class="image-carousel-overlay"></div>
+	</div>
+
+	<!-- main body, as in, where the content is after the carousel -->
+	<div class="main">
+		<h1>Assistive Dog Treat Dispenser</h1>
+		<div class="flex fflat project-top-block">
+			<div class="flex ftall project-left-block">
+				<div>
+					<h2>My Role</h2>
+					<p>Group Member</p>
+				</div>
+				<div>
+					<h2>Course</h2>
+					<p>ME40: Engineering Design I</p>
+				</div>
+				<div>
+					<h2>Timeline</h2>
+					<p>March - May 2026</p>
+				</div>
+			</div>
+			<div class="flex ftall project-right-block">
+				<img src="portfolio/dog-treat-dispenser/cover.JPG"
+					alt="Dog treat dispenser cover image; dog treat dispenser strapped to wheelchair arm">
+				<div>
+					<h2>Summary</h2>
+					<p class="indented">Our team created an assistive dog treat dispenser working with a client and
+						their service dog.
+						The final result was a device on the client’s wheelchair that gives out one treat at a time
+						with a light press of a
+						lever. In doing this project, I learned advanced SolidWorks techniques as well as respecting the
+						needs of a real world client.
+					</p>
+				</div>
+			</div>
+		</div>
+		<div class="top-border left-text">
+			<h2>Background</h2>
+			<p class="indented">Our final project in ME40 was a user-centered design project with a specific client.
+				Split into groups, we got into contact with a client. Our client relies on their service dog for
+				achieving daily tasks, so they need to give treats in response to a successful task completion to ensure
+				the dog remains well-trained.
+			</p>
+			<h3>Issues with the Client’s Current Method</h3>
+			<p class="indented">
+				The client stored treats in a ziploc bag on their lap. However, since the client has mobility issues
+				with their arm, it is hard for the client to pick up one treat from the bag at a time. Additionally, if
+				the bag spills or falls out of the client’s lap, the treats will be eaten by the client’s service dog,
+				causing interference with the dog’s usual training.
+			</p>
+			<h3>List of User Needs</h3>
+			<p class="indented">
+				Our team derived requirements for our dispenser from interviews with the client and watching videos
+				of the client and their service dog performing tasks. Here are some of the most pertinent ones.
+			</p>
+		</div>
+		<div class="talking-points">
+			<p>The treat dispenser:</p>
+			<ul>
+				<li>
+					gives out one treat at a time
+				</li>
+				<li>
+					works with Iam’s large adult dry kibble
+				</li>
+				<li>
+					attaches to/detaches from the inside of the right armrest of wheelchair
+				</li>
+				<li>
+					allows the client to pinch treat once dispensed
+				</li>
+				<li>
+					retains all treats even after a fall
+				</li>
+				<li>
+					is activated via a simple motion that the client can perform
+				</li>
+			</ul>
+		</div>
+		<div class="top-border">
+			<h2>Process</h2>
+			<p class="indented left-text">
+				Our group first looked into mechanisms that would allow one treat to be dispensed at a time. It was a
+				surprisingly difficult problem, as the kibble we were using was not at all uniform in size, as proven by
+				the measurements I took of them using some calipers...
+			</p>
+		</div>
+		<div class="flex ftall center-image">
+			<img src="portfolio/dog-treat-dispenser/brainstorming.JPG"
+				alt="Dog treat mechanism brainstorming ideas with treat measurements">
+			<p>
+				Why don’t they invent treats that are all the same size?
+			</p>
+		</div>
+		<p class="indented left-text">
+			We then landed on a windmill mechanism that would hold one treat at a time, and, when a lever was pressed,
+			drop a treat down into a dish where the client could pinch a treat.
+		</p>
+		<div class="flex ftall center-image">
+			<img src="portfolio/dog-treat-dispenser/slice-through.JPG" alt="Final mechanism design of the dispenser">
+			<p>
+				The final mechanism of the dispenser– featuring the funnel and windmill
+			</p>
+		</div>
+		<p class="indented left-text">
+			Overall, my main contributions to this project were creating the overall shape of
+			the device and also figuring out how the device would attach to the wheelchair.
+		</p>
+		<h3>Shaping the dispenser</h3>
+		<div class="flex fflat block1">
+			<div class="block1-text">
+				<p class="indented">
+					To ensure that the dispenser could be refilled but also tightly hold treats, we decided early on
+					that the lid of the dispenser would be a screw-on cap, like any bottle. SolidWorks does have a
+					built-in threading tool, but I soon realized that this tool did not have an easy way to account for
+					tolerances. This resulted in the finished pieces being hard to fit on and awkwardly jutting out when
+					put together.
+				</p>
+				<p class="indented">
+					As such, I learned that the best way to do threading is to just do it yourself. I used the spiral
+					and sweep features to make a custom threading. To make the tap, I made the threading profile
+					slightly larger and subtracted it from the other piece. That way, the tolerances were preserved and
+					the pieces fit together smoothly.
+				</p>
+			</div>
+			<div class="flex ftall block1-image">
+				<img src="portfolio/dog-treat-dispenser/physical-v1.JPG"
+					alt="First physical version, with pieces not fitting together">
+				<p>It may not seem like it, but those pieces took a stupid amount of effort to screw on</p>
+			</div>
+		</div>
+		<div class="flex fflat block1">
+			<div class="block1-text">
+				<p class="indented">
+					Another piece that I engineered was the bottom piece, which featured 3, rectangular holes that were
+					dimensioned to be the width of a velcro strap we found with help from our professor. With these
+					holes, the device could be strapped onto the wheelchair tightly. I also cut multiple in case the
+					client wanted the direction of the dispenser to be different than straight ahead.
+				</p>
+			</div>
+			<div class="flex ftall block1-image">
+				<img src="portfolio/dog-treat-dispenser/physical-v2.JPG"
+					alt="The device securely fastened to the wheelchair arm via velcro">
+				<p>The device securely fastened to the wheelchair arm via velcro</p>
+			</div>
+		</div>
+		<h2>Results</h2>
+		<div class="flex fflat block1">
+			<div class="block1-text">
+				<p class="indented">
+					The dog treat dispenser our team made directly addresses the initial user needs that were identified
+					at the beginning of the project.
+				</p>
+				<p class="indented">
+					To operate, one fills the top funnel with dog treats. The treats will fall down into a chute and
+					onto a windmill mechanism. The lever moves the windmill one bucket at a time, meaning one treat
+					falls at a time. There are stubs to prevent the windmill from spinning 360 degrees.
+				</p>
+				<p class="indented">
+					Some areas of improvement would be to alter the windmill mechanism to ensure one treat is dropped at
+					a time. Technically, if more than one treat drops, the client can choose to pick up one at a time.
+					However, it was always our intention to ensure that moving the lever once would always drop one
+					treat. Another addition would be to make the funnel container clear so that the client can visually
+					see how many treats are left without opening the top.
+
+				</p>
+			</div>
+			<div class="flex ftall block1-image">
+				<img src="portfolio/dog-treat-dispenser/physical-final.JPG"
+					alt="Final design with dog treats at the bottom to be picked up">
+				<p>Final design with dog treats at the bottom to be picked up</p>
+			</div>
+		</div>
+		<div class="top-border">
+			<h2>Photo credits</h2>
+			<ul>
+				<li>Device attachment photos from Alberto de la Villa Ramirez</li>
+			</ul>
+		</div>
+		<div class="flex fflat end-of-page-points top-border">
+			<div class="talking-points">
+				<h2>What I learned/used</h2>
+				<ul>
+					<li>Needfinding</li>
+					<li>Engineering requirements</li>
+					<li>Rapid prototyping</li>
+					<li>CAD</li>
+					<li>Custom threading in SolidWorks</li>
+					<li>SolidWorks assemblies</li>
+					<li>Delegating work</li>
+				</ul>
+			</div>
+			<div class="talking-points">
+				<h2>Shoutouts</h2>
+				<ul>
+					<li>My teammates:
+						<ul>
+							<li>Alberto de la Villa Ramirez</li>
+							<li>Isaac Meredith</li>
+							<li>Joaquin Tahta</li>
+						</ul>
+					</li>
+					<li>Professor Kristen Wendell</li>
+					<li>Our client and their service dog</li>
+				</ul>
+			</div>
+		</div>
+		<div class="flex fflat back-buttons">
+			<button onclick="scrollToTop()" id="button-to-top">Back to top</button>
+			<a class="button-prev red" href="portfolio.html">Back to Portfolio</a>
+		</div>
+	</div>
+
+	<!-- Footer -->
+	<div class="footer flex fflat top-border">
+		<!-- Internal links -->
+		<div class="footer-links-internal flex">
+			<a href="index.html">Home</a>
+			<a href="portfolio.html">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank">Resume</a>
+			<a href="blog.html">Blog</a>
+		</div>
+		<!-- Mobile footer box for external links -->
+		<div class="flex mobile-footer-box mobile_show">
+			<div class="contact-links flex ftall">
+				<h3>Contact Me</h3>
+				<div class="flex fflat">
+					<a id="mailIconMobile"><span class="material-symbols-outlined">
+							mail
+						</span></a>
+					<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
+							src="images/linkedin-logo.png" alt="Linkedin logo"></a>
+				</div>
+			</div>
+			<div class="footer-links-external flex ftall">
+				<h3>Follow Me</h3>
+				<div class="flex fflat">
+					<a href="https://www.youtube.com/@thomaspark2005" target="_blank"><img src="images/youtube-logo.svg"
+							alt="Youtube logo"></a>
+					<a href="https://github.com/thomaspark2005" target="_blank"><img src="images/github-logo.svg"
+							alt="Github logo"></a>
+				</div>
+			</div>
+		</div>
+		<!-- Regular footer boxes when not on mobile -->
+		<div class="contact-links flex ftall mobile_hide">
+			<h3>Contact Me</h3>
+			<div class="flex fflat">
+				<a id="mailIcon"><span class="material-symbols-outlined">
+						mail
+					</span></a>
+				<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
+						src="images/linkedin-logo.png" alt="Linkedin logo"></a>
+			</div>
+		</div>
+		<div class="footer-links-external flex ftall mobile_hide">
+			<h3>Follow Me</h3>
+			<div class="flex fflat">
+				<a href="https://www.youtube.com/@thomaspark2005" target="_blank"><img src="images/youtube-logo.svg"
+						alt="Youtube logo"></a>
+				<a href="https://github.com/thomaspark2005" target="_blank"><img src="images/github-logo.svg"
+						alt="Github logo"></a>
+			</div>
+		</div>
+	</div>
+	<div class="flex fflat copyright-block">
+		<p>© 2026 Thomas Park</p>
+		<a href="changelog.html">Changelog</a>
+	</div>
+
+	<!-- Script for interactive elements -->
+	<script src="scripts/main-interactives.js" defer></script>
+</body>
+
+</html>
