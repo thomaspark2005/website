@@ -11,7 +11,6 @@
 	<link rel="stylesheet" href="styles/normal-style.css">
 	<link rel="stylesheet" href="styles/mobile-style.css">
 
-	<!-- Credit to Microsoft for literally the best icon ever. For more info: https://support.microsoft.com/en-us/office/get-creative-with-3d-models-ec5feb79-b0af-47f6-a885-151fcc88ac0a-->
 	<link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96" />
 	<link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
 	<link rel="shortcut icon" href="images/favicon/favicon.ico" />
@@ -36,7 +35,7 @@
 			<p>Please don't put my email in spam chains...</p>
 			<a class="email-text">thomaspark2005[at]gmail.com</a>
 		</div>
-		<div id="email-cancel-button" class="flex ftall">
+		<div id="email-cancel-button" class="flex ftall" role="button" tabindex="0">
 			<span class="material-symbols-outlined">
 				close
 			</span>
@@ -89,64 +88,118 @@
 			the layout of the page.</p>
 		<p class="mobile_show">Here are some of my most recent completed projects.</p>
 		<!-- TODO: Add content filters so you can see all projects of a certain type -->
-		<div class="flex fflat button-holder mobile_hide">
-			<div class="flex fflat" id="masonry-button">
-				<span class="material-symbols-outlined">
-					check_box
-				</span>
-				<p>Masonry</p>
+		<div class="flex fflat portfolio-options-box">
+			<div class="flex fflat button-holder mobile_hide">
+				<div class="flex fflat" id="masonry-button" role="button" tabindex="0">
+					<span class="material-symbols-outlined">
+						check_box
+					</span>
+					<p>Masonry</p>
+				</div>
+				<div class="flex fflat" id="list-button" role="button" tabindex="0">
+					<span class="material-symbols-outlined">
+						check_box_outline_blank
+					</span>
+					<p>List</p>
+				</div>
 			</div>
-			<div class="flex fflat" id="list-button">
-				<span class="material-symbols-outlined">
-					check_box_outline_blank
-				</span>
-				<p>List</p>
+			<div class="flex fflat filter-holder" id="filter-button" role="button" tabindex="0">
+				<a>Filters</a>
 			</div>
 		</div>
+		<div class="flex ftall" id="filter-menu">
+			<p>Human factors</p>
+			<div class="flex fflat">
+				<a filter-by="user-centered design" role="button" tabindex="0">User-centered design</a>
+				<a filter-by="usability testing" role="button" tabindex="0">Usability testing</a>
+				<a filter-by="figma" role="button" tabindex="0">Figma</a>
+				<a filter-by="needfinding" role="button" tabindex="0">Needfinding</a>
+				<a filter-by="task analysis" role="button" tabindex="0">Task analysis</a>
+				<a filter-by="risk assessment" role="button" tabindex="0">Risk assessment</a>
+				<a filter-by="observational research" role="button" tabindex="0">Observational research</a>
+			</div>
+			<p>Manufacturing</p>
+			<div class="flex fflat">
+				<a filter-by="solidworks" role="button" tabindex="0">SolidWorks</a>
+				<a filter-by="prototyping" role="button" tabindex="0">Prototyping</a>
+			</div>
+			<p>Computer science</p>
+			<div class="flex fflat">
+				<a filter-by="website design" role="button" tabindex="0">Website design</a>
+			</div>
+		</div>
+		<div id="portfolio-gallery-nothing">
+			<p>No portfolio entries match the current filters.<br>Please remove some filters!</p>
+		</div>
 		<div class="portfolio-gallery" id="portfolio-gallery">
-			<div class="flex portfolio-gallery-container" id="charmera">
+			<div class="flex portfolio-gallery-container" id="wip1"
+				filter-tags="user-centered design,website design" role="button" tabindex="0">
+				<img src="images/carousel/website-collage.jpg" class="nah-center-it"
+					alt="Website cover image; closer view of the scrolling background">
+				<div class="portfolio-text-container">
+					<h2>My Website</h2>
+					<p class="areas">User-centered design, Website design</p>
+					<p>Creating my new corner of the Internet-- all coded by hand!</p>
+				</div>
+			</div>
+			<div class="flex portfolio-gallery-container" id="charmera"
+				filter-tags="prototyping,usability testing,figma" role="button" tabindex="0">
 				<img src="portfolio/charmera/cover.png"
 					alt="Charmera project cover image; illustrations of the new camera UI">
 				<div class="portfolio-text-container">
 					<h2>“Charmera” Camera Project</h2>
-					<p class="areas">Skills: Usability testing, Moodboards, Figma</p>
+					<p class="areas">Prototyping, Usability testing, Figma</p>
 					<p>Designing a small camera’s form and interface with usability tests and co-designing</p>
 				</div>
 			</div>
-			<div class="flex portfolio-gallery-container" id="airplane-safety-system">
+			<div class="flex portfolio-gallery-container" id="airplane-safety-system"
+				filter-tags="user-centered design,usability testing,figma" role="button" tabindex="0">
 				<img src="portfolio/airplane-safety-system/cover.png"
 					alt="Airplane Safety System cover image; illustrations of airplane safety screens">
 				<div class="portfolio-text-container">
 					<h2>Airplane Safety Interactive Program</h2>
-					<p class="areas">Skills: Figma, User-centered design</p>
+					<p class="areas">User-centered design, Usability testing, Figma</p>
 					<p>Building a new airplane safety app on Figma to replace typical in-flight safety videos</p>
 				</div>
 			</div>
-			<div class="flex portfolio-gallery-container" id="dog-treat-dispenser">
+			<div class="flex portfolio-gallery-container" id="dog-treat-dispenser"
+				filter-tags="solidworks,needfinding,user-centered design" role="button" tabindex="0">
 				<img src="portfolio/dog-treat-dispenser/cover.JPG" class="nah-center-it"
 					alt="Dog treat dispenser cover image; dog treat dispenser strapped to wheelchair arm">
 				<div class="portfolio-text-container">
 					<h2>Assistive Dog Treat Dispenser</h2>
-					<p class="areas">Skills: Solidworks, Needfinding, User-centered design</p>
+					<p class="areas">Solidworks, Needfinding, User-centered design</p>
 					<p>Creating an assistive dog treat dispenser for a client and their service dog</p>
 				</div>
 			</div>
-			<div class="flex portfolio-gallery-container" id="wip">
+			<div class="flex portfolio-gallery-container" id="wip2" filter-tags="solidworks,prototyping"
+				role="button" tabindex="0">
 				<img src="portfolio/embosser/cover.JPG"
 					alt="Embosser cover image; various tools on a workbench, with some 3D printed embossers">
 				<div class="portfolio-text-container">
 					<h2>Mechanism Design: Embosser</h2>
-					<p class="areas">Skills: Solidworks, Engineering, Prototyping</p>
+					<p class="areas">Solidworks, Prototyping</p>
 					<p>How I made a tin-foil embosser and the many pitfalls that occurred</p>
 				</div>
 			</div>
-			<div class="flex portfolio-gallery-container" id="wip2">
+			<div class="flex portfolio-gallery-container" id="wip3" filter-tags="task analysis,risk assessment"
+				role="button" tabindex="0">
 				<img src="portfolio/johnny-cash/cover.jpg"
 					alt="Johnny Cash's Car Theft cover image; illustration of a cartoon Johnny Cash about to put a wheel onto a car">
 				<div class="portfolio-text-container">
 					<h2>Johnny Cash's Car Theft</h2>
-					<p class="areas">Skills: Task analysis, Risk assessment</p>
+					<p class="areas">Task analysis, Risk assessment</p>
 					<p>Seeing if Johnny Cash can actually steal a car as described in his song “One Piece at a Time”</p>
+				</div>
+			</div>
+			<div class="flex portfolio-gallery-container" id="wip4"
+				filter-tags="observational research,task analysis" role="button" tabindex="0">
+				<img src="portfolio/colette/cover.jpg" class="nah-center-it"
+					alt="Observational research cover image; photo of Colette Bakery in Medford, MA">
+				<div class="portfolio-text-container">
+					<h2>Colette Bakery Observational Research</h2>
+					<p class="areas">Observational research, Task analysis</p>
+					<p>Performing observational research to understand how queueing works at a real bakery</p>
 				</div>
 			</div>
 		</div>
@@ -187,7 +240,7 @@
 		<div class="contact-links flex ftall mobile_hide">
 			<h3>Contact Me</h3>
 			<div class="flex fflat">
-				<a id="mailIcon"><span class="material-symbols-outlined">
+				<a id="mailIcon" role="button" tabindex="0"><span class="material-symbols-outlined">
 						mail
 					</span></a>
 				<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
@@ -211,7 +264,7 @@
 
 	<!-- Script for interactive elements -->
 	<script src="scripts/main-interactives.js" defer></script>
-	<script src="scripts/display-modes.js" defer></script>
+	<script src="scripts/portfolio-interactives.js" defer></script>
 	<script src="scripts/page-redirects.js" defer></script>
 </body>
 

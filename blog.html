@@ -11,7 +11,6 @@
 	<link rel="stylesheet" href="styles/normal-style.css">
 	<link rel="stylesheet" href="styles/mobile-style.css">
 
-	<!-- Credit to Microsoft for literally the best icon ever. For more info: https://support.microsoft.com/en-us/office/get-creative-with-3d-models-ec5feb79-b0af-47f6-a885-151fcc88ac0a-->
 	<link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96" />
 	<link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
 	<link rel="shortcut icon" href="images/favicon/favicon.ico" />
@@ -36,7 +35,7 @@
 			<p>Please don't put my email in spam chains...</p>
 			<a class="email-text">thomaspark2005[at]gmail.com</a>
 		</div>
-		<div id="email-cancel-button" class="flex ftall">
+		<div id="email-cancel-button" class="flex ftall" role="button" tabindex="0">
 			<span class="material-symbols-outlined">
 				close
 			</span>
@@ -90,13 +89,13 @@
 		<p class="mobile_show">Welcome to my blog! Read what I've been up to recently.</p>
 		<!-- TODO: Add content filters so you can see all projects of a certain type -->
 		<div class="flex fflat button-holder mobile_hide">
-			<div class="flex fflat" id="masonry-button">
+			<div class="flex fflat" id="masonry-button" role="button" tabindex="0">
 				<span class="material-symbols-outlined">
 					check_box
 				</span>
 				<p>Masonry</p>
 			</div>
-			<div class="flex fflat" id="list-button">
+			<div class="flex fflat" id="list-button" role="button" tabindex="0">
 				<span class="material-symbols-outlined">
 					check_box_outline_blank
 				</span>
@@ -104,7 +103,7 @@
 			</div>
 		</div>
 		<div class="portfolio-gallery blog" id="portfolio-gallery">
-			<div class="flex portfolio-gallery-container" id="website-post">
+			<div class="flex portfolio-gallery-container" id="website-post" role="button" tabindex="0">
 				<img src="blog/website-post/cover.PNG" alt="Website cover image; concept art for this website">
 				<div class="portfolio-text-container">
 					<h2>Welcome to my new website!</h2>
@@ -112,7 +111,7 @@
 					<p>Behind the scenes on my 100% self-coded website!</p>
 				</div>
 			</div>
-			<div class="flex portfolio-gallery-container" id="tv-post-1">
+			<div class="flex portfolio-gallery-container" id="tv-post-1" role="button" tabindex="0">
 				<img src="blog/tv-post-1/cover.JPG" class="nah-center-it"
 					alt="TV post cover image; notebook sketches of the TV speaker">
 				<div class="portfolio-text-container">
@@ -121,7 +120,7 @@
 					<p>See the beginnings of my latest project: a singing CRT television...</p>
 				</div>
 			</div>
-			<div class="flex portfolio-gallery-container" id="art-post-1">
+			<div class="flex portfolio-gallery-container" id="art-post-1" role="button" tabindex="0">
 				<img src="blog/art-post-1/cover.jpg" alt="Art post cover image; doodles on an engineering page">
 				<div class="portfolio-text-container">
 					<h2>Recent Doodles Collection</h2>
@@ -167,7 +166,7 @@
 		<div class="contact-links flex ftall mobile_hide">
 			<h3>Contact Me</h3>
 			<div class="flex fflat">
-				<a id="mailIcon"><span class="material-symbols-outlined">
+				<a id="mailIcon" role="button" tabindex="0"><span class="material-symbols-outlined">
 						mail
 					</span></a>
 				<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
@@ -191,7 +190,7 @@
 
 	<!-- Script for interactive elements -->
 	<script src="scripts/main-interactives.js" defer></script>
-	<script src="scripts/display-modes.js" defer></script>
+	<script src="scripts/portfolio-interactives.js" defer></script>
 	<script src="scripts/page-redirects.js" defer></script>
 </body>
 

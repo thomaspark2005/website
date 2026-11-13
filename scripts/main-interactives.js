@@ -120,10 +120,23 @@ randomlyColor();
 
 // When either email button is pressed, call the email pop up function
 emailButton.addEventListener('click', showEmailPopUp)
+// handle no mouse using enter
+emailButton.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+        showEmailPopUp(event);
+    }
+});
+
 emailButtonMobile.addEventListener('click', showEmailPopUp)
 
 // When the cancel button is clicked, make it go away
 cancelEmailButton.addEventListener('click', closeEmailPopUp);
+// handle no mouse using enter
+cancelEmailButton.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+        closeEmailPopUp(event);
+    }
+});
 
 // When menu burger is clicked, open mobile menu
 menuBurger.addEventListener('click', toggleMobileMenu)

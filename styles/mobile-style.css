@@ -152,6 +152,23 @@
         max-width: 100%;
     }
 
+    /* Filter buttons */
+
+    .filter-holder {
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 10px;
+        cursor: pointer;
+
+        min-width: 50%;
+        max-width: 60%;
+    }
+
+    #filter-button a {
+        font-size: 1.2em;
+        padding: 10px 20px 10px 20px;
+    }
+
     /* Portfolio content */
 
     .portfolio-gallery {

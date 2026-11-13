@@ -5,13 +5,12 @@
 	<meta charset="UTF-8">
 	<!-- Thanks to w3schools for help with the viewport -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Page not finished</title>
+	<title>Changelog</title>
 
 	<!-- CSS files -->
 	<link rel="stylesheet" href="styles/normal-style.css">
 	<link rel="stylesheet" href="styles/mobile-style.css">
 
-	<!-- Credit to Microsoft for literally the best icon ever. For more info: https://support.microsoft.com/en-us/office/get-creative-with-3d-models-ec5feb79-b0af-47f6-a885-151fcc88ac0a-->
 	<link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96" />
 	<link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
 	<link rel="shortcut icon" href="images/favicon/favicon.ico" />
@@ -36,7 +35,7 @@
 			<p>Please don't put my email in spam chains...</p>
 			<a class="email-text">thomaspark2005[at]gmail.com</a>
 		</div>
-		<div id="email-cancel-button" class="flex ftall">
+		<div id="email-cancel-button" class="flex ftall" role="button" tabindex="0">
 			<span class="material-symbols-outlined">
 				close
 			</span>
@@ -84,6 +83,23 @@
 	<!-- main body, as in, where the content is after the carousel -->
 	<div class="main">
 		<h1>Changelog</h1>
+		<div class="top-border changelog">
+			<h2>v1.1 (11/13/2026)</h2>
+			<p>Filters + Increased Accessibility</p>
+			<ul>
+				<li>Added filters to Portfolio Page</li>
+				<li>Added Portfolio cards for:
+					<ul>
+						<li>My website (portfolio version)</li>
+						<li>Colette Observational Research</li>
+						<li>(Actual content for these pages will be added in v1.2)</li>
+					</ul>
+				</li>
+				<li>Can now use "Tab" + "Enter" to navigate website without mouse</li>
+				<li>Portfolio and Blog pages now display 3 columns of cards instead of 2 on non-mobile devices</li>
+				<li>Renamed display-modes.js to portfolio-interactives.js</li>
+			</ul>
+		</div>
 		<div class="top-border changelog">
 			<h2>v1.0 (9/8/2026)</h2>
 			<p>Initial commit of the website!</p>
@@ -159,7 +175,7 @@
 		<div class="contact-links flex ftall mobile_hide">
 			<h3>Contact Me</h3>
 			<div class="flex fflat">
-				<a id="mailIcon"><span class="material-symbols-outlined">
+				<a id="mailIcon" role="button" tabindex="0"><span class="material-symbols-outlined">
 						mail
 					</span></a>
 				<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img

@@ -1,5 +1,10 @@
 @charset "UTF-8";
 
+html {
+    /* no pesky going past my menu bar >:( */
+    overscroll-behavior-y: none;
+}
+
 /* Thanks to w3schools for the help with the flexboxes: https://www.w3schools.com/css/css3_flexbox.asp */
 /* Flexbox settings */
 .flex {
@@ -268,6 +273,10 @@ div.small-feature div.feature-content {
 
 /* Portfolio gallery */
 
+.portfolio-options-box {
+    justify-content: space-between;
+}
+
 /* holds options for displaying gallery */
 .button-holder {
     width: 25%;
@@ -288,10 +297,71 @@ div.small-feature div.feature-content {
     font-size: 2.5em;
 }
 
+/* filter stuff */
+
+.filter-holder {
+    justify-content: end;
+    align-items: center;
+    margin-bottom: 30px;
+    cursor: pointer;
+
+    min-width: 20%;
+    max-width: 25%;
+}
+
+#filter-button a {
+    font-size: 1.5em;
+    border: 5px solid black;
+    padding: 10px 30px 10px 30px;
+    border-radius: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+div#filter-menu {
+    display: none;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 40px;
+}
+
+div#filter-menu.show {
+    display: block;
+}
+
+div#filter-menu p {
+    margin-bottom: 10px;
+}
+
+div#filter-menu a {
+    font-size: 1.1em;
+    border: 5px solid black;
+    padding: 10px;
+    border-radius: 30px;
+    align-self: start;
+
+    cursor: pointer;
+}
+
+div#filter-menu a.active,
+#filter-button a.active {
+    background-color: black;
+    color: white;
+}
+
+div#filter-menu div.flex {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
 /* main gallery container */
 .portfolio-gallery {
-    column-count: 2;
-    column-gap: 5%;
+    column-count: 3;
+    column-gap: 2.5%;
 
     width: 100%;
     margin-bottom: 50px;
@@ -299,6 +369,8 @@ div.small-feature div.feature-content {
 
 /* gallery "card" */
 .portfolio-gallery-container {
+    display: flex;
+
     break-inside: avoid;
 
     flex-direction: column;
@@ -314,6 +386,19 @@ div.small-feature div.feature-content {
     cursor: pointer;
     transition: 0.5s;
     transition-timing-function: ease-in-out;
+}
+
+/* hide when filter dictates */
+.portfolio-gallery-container.hidden {
+    display: none;
+}
+
+#portfolio-gallery-nothing {
+    display: none;
+}
+
+#portfolio-gallery-nothing.show {
+    display: block;
 }
 
 /* special rule for the gallery on the blog page */
