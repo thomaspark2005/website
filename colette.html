@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<!-- Thanks to w3schools for help with the viewport -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Colette Observation</title>
+
+	<!-- CSS files -->
+	<link rel="stylesheet" href="styles/normal-style.css">
+	<link rel="stylesheet" href="styles/mobile-style.css">
+
+	<link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
+	<link rel="shortcut icon" href="images/favicon/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png" />
+	<meta name="apple-mobile-web-app-title" content="TP Site" />
+	<link rel="manifest" href="images/favicon/site.webmanifest" />
+
+	<!-- Thanks to Google Fonts for the menu and mail icons -->
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close,mail,menu" />
+
+	<!-- Google font embed for Onest -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://F/fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<!-- stuff for email pop up -->
+	<div id="email-box-box" class="flex ftall">
+		<div class="email-box flex ftall">
+			<p>Please don't put my email in spam chains...</p>
+			<a class="email-text">thomaspark2005[at]gmail.com</a>
+		</div>
+		<div id="email-cancel-button" class="flex ftall" role="button" tabindex="0">
+			<span class="material-symbols-outlined">
+				close
+			</span>
+		</div>
+	</div>
+	<div id="doc-bg"></div>
+
+	<!-- dropdown menu on mobile -->
+
+	<div class="ftall" id="dropdown-menu">
+		<!-- buttons to each page -->
+		<div class="ftall" id="dropdown-buttons">
+			<a href="index.html">Home</a>
+			<a href="portfolio.html">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank">Resume</a>
+			<a href="blog.html">Blog</a>
+		</div>
+	</div>
+
+	<!-- top menu bar -->
+	<div class="menubar flex fflat" id="topMenuBar">
+		<div class="signature-container flex fflat">
+			<img style="max-width: 90%" src="images/not-my-real-signature.png" alt="Thomas Park">
+		</div>
+		<!-- mobile menu burger icon -->
+		<a class="menu-button mobile_show" id="burger">
+			<span class="material-symbols-outlined">menu</span>
+		</a>
+		<!-- buttons to each page -->
+		<div class="pagebuttons flex fflat">
+			<a href="index.html" class="menubutton">Home</a>
+			<a href="portfolio.html" class="menubutton">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank" class="menubutton">Resume</a>
+			<a href="blog.html" class="menubutton">Blog</a>
+		</div>
+	</div>
+
+	<div class="carousel-container">
+		<!-- div that holds the image carousel on each page -->
+		<div class="image-carousel"></div>
+		<!-- fade between carousel and rest of page -->
+		<div class="image-carousel-overlay"></div>
+	</div>
+
+	<!-- main body, as in, where the content is after the carousel -->
+	<div class="main">
+		<h1>Colette Observational Research</h1>
+		<div class="flex fflat project-top-block">
+			<div class="flex ftall project-left-block">
+				<div>
+					<h2>Course</h2>
+					<p>ENP64: Methods for Human Factors Engineering</p>
+				</div>
+				<div>
+					<h2>Timeline</h2>
+					<p>October - November 2025</p>
+				</div>
+			</div>
+			<div class="flex ftall project-right-block">
+				<img src="portfolio/colette/cover.jpg"
+					alt="Colette cover image; outside view of Colette Bakery in Medford, MA">
+				<div>
+					<h2>Summary</h2>
+					<p class="indented">The goal of this observational research assignment was to catalog and quantify
+						typical customer journeys at Colette Bakery. I saw certain patterns in customer and worker
+						interaction and offered some recommendations that may help with the experience for patrons and
+						employees at Colette alike.
+					</p>
+				</div>
+			</div>
+		</div>
+		<div class="top-border left-text">
+			<h2>Background</h2>
+			<p class="indented">
+				<a href="https://www.colettebakery.com/" target="_blank">Colette Bakery</a> is a French bakery and
+				pastry shop with its main location in Medford, Massachusetts. I
+				was presented an opportunity in ENP64 to go there for an assignment. Not only would I be reimbursed for
+				some of my sweet treat purchases by Professor Miller (thank you, Professor Miller!), but I would also
+				get
+				firsthand experience in observational research, an important method in the field of human factors.
+			</p>
+			<p class="indented">
+				The observational assignment consisted of 2 parts: an informal observation and a formal observation.
+			</p>
+		</div>
+		<div class="top-border">
+			<h2>Process</h2>
+			<h3>Informal Observation</h3>
+			<div class="flex fflat block1">
+				<div class="block1-text">
+					<p class="indented">
+						In my informal observation, I sat in Colette for an hour collecting some notes about how people
+						would interact with the space. An obvious function of a bakery is to provide people with food,
+						so I focused on how exactly Colette did just that. I looked into how long people stayed, how
+						they interacted with the staff behind the counter, as well as what they did while waiting for
+						food. Using the notes gathered, I could see that many different user experiences occurred at
+						Colette, even if all the people were there for the same reason.
+					</p>
+				</div>
+				<div class="flex ftall block1-image">
+					<img src="portfolio/colette/informal-food.jpg"
+						alt="Pastries that were bought during my informal observation of Colette">
+					<p>Pastries that I got during my first observation at Colette– a ham and cheese croissant and a
+						chausson aux pommes.
+					</p>
+				</div>
+			</div>
+			<h3>Formal Observation</h3>
+			<div class="flex fflat block1">
+				<div class="block1-text">
+					<p class="indented">
+						For my formal observation, I came back to Colette with a list of tasks that a potential customer
+						could do based on the notes from the informal observation. Below are the various tasks that a
+						customer could do (with required tasks having an asterisk):
+					</p>
+					<div class="talking-points">
+						<ul>
+							<li>Join line</li>
+							<li>Look at all options for food</li>
+							<li>Order food*</li>
+							<li>Look at options for drinks</li>
+							<li>Order drink*</li>
+							<li>Wait for food/drink</li>
+							<li>Grab food/drink from employee*</li>
+							<li>Sit down to eat</li>
+							<li>Leave*</li>
+						</ul>
+					</div>
+					<p class="indented">
+						After ordering some food, I then got to tracking 5 specific visitors to the bakery and checked
+						off if they completed the above tasks. In particular, I noted the order in which they completed
+						the tasks as well as the time it took to complete each of them.
+					</p>
+				</div>
+				<div class="flex ftall block1-image">
+					<img src="portfolio/colette/formal-food.jpg"
+						alt="Pastries that were bought during my formal observation of Colette">
+					<p>
+						Pastries that I got during my second observation at Colette– a chocolate croissant and a
+						flammekueche bread.
+					</p>
+				</div>
+			</div>
+		</div>
+		<div class="top-border">
+			<h2>Results</h2>
+			<div class="flex fflat block1">
+				<div class="block1-text">
+					<p class="indented">
+						From both observations, I noted some potential pain points with the experience at Colette.
+						Because of
+						how the food was arranged at the counter, people who join the queue do not get to see all of the
+						items
+						before they are asked what they would like. The period of greatest downtime for most customers
+						was
+						waiting for drinks to be made. The task checklist also allowed me to see which customers seemed
+						to be
+						familiar with the layout of the store. For instance, one customer was in and out of the bakery
+						within 4
+						minutes and only did the 5 “necessary” visitor actions.
+					</p>
+					<p class="indented">
+						In my final report I felt as if improving the current queueing situation could benefit Colette.
+						Having a whiteboard or screen of currently available bakery items would avoid customers needing
+						to order before seeing all their options. It may also permit the line to go further into the
+						store and clear up a path to the bakery’s bathroom. Whether Colette Bakery will take my
+						recommendation is up to them!
+					</p>
+				</div>
+				<div class="flex ftall block1-image">
+					<img src="portfolio/colette/notes.jpg" alt="My notes during the formal observation">
+					<p>
+						Some of my notes during the formal observation
+					</p>
+				</div>
+			</div>
+		</div>
+		<div class="flex fflat end-of-page-points top-border">
+			<div class="talking-points">
+				<h2>What I learned/used</h2>
+				<ul>
+					<li>Observational research
+						<ul>
+							<li>
+								Informal observation
+							</li>
+							<li>
+								Formal observation
+							</li>
+						</ul>
+					</li>
+					<li>Task analysis</li>
+					<li>Flammekueche is really yummy</li>
+				</ul>
+			</div>
+			<div class="talking-points">
+				<h2>Shoutouts</h2>
+				<ul>
+					<li>Professor Dave Miller (again, especially for reimbursing some of the expenses!)</li>
+					<li>Colette Bakery</li>
+					<li>Customers at Colette on the days I went to observe</li>
+				</ul>
+			</div>
+		</div>
+		<div class="flex fflat back-buttons">
+			<button onclick="scrollToTop()" id="button-to-top">Back to top</button>
+			<a class="button-prev red" href="portfolio.html">Back to Portfolio</a>
+		</div>
+	</div>
+
+	<!-- Footer -->
+	<div class="footer flex fflat top-border">
+		<!-- Internal links -->
+		<div class="footer-links-internal flex">
+			<a href="index.html">Home</a>
+			<a href="portfolio.html">Portfolio</a>
+			<a href="docs/tdp_resume.pdf" target="_blank">Resume</a>
+			<a href="blog.html">Blog</a>
+		</div>
+		<!-- Mobile footer box for external links -->
+		<div class="flex mobile-footer-box mobile_show">
+			<div class="contact-links flex ftall">
+				<h3>Contact Me</h3>
+				<div class="flex fflat">
+					<a id="mailIconMobile"><span class="material-symbols-outlined">
+							mail
+						</span></a>
+					<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
+							src="images/linkedin-logo.png" alt="Linkedin logo"></a>
+				</div>
+			</div>
+			<div class="footer-links-external flex ftall">
+				<h3>Follow Me</h3>
+				<div class="flex fflat">
+					<a href="https://www.youtube.com/@thomaspark2005" target="_blank"><img src="images/youtube-logo.svg"
+							alt="Youtube logo"></a>
+					<a href="https://github.com/thomaspark2005" target="_blank"><img src="images/github-logo.svg"
+							alt="Github logo"></a>
+				</div>
+			</div>
+		</div>
+		<!-- Regular footer boxes when not on mobile -->
+		<div class="contact-links flex ftall mobile_hide">
+			<h3>Contact Me</h3>
+			<div class="flex fflat">
+				<a id="mailIcon" role="button" tabindex="0"><span class="material-symbols-outlined">
+						mail
+					</span></a>
+				<a href="https://www.linkedin.com/in/thomas-park-7b355730a" target="_blank"><img
+						src="images/linkedin-logo.png" alt="Linkedin logo"></a>
+			</div>
+		</div>
+		<div class="footer-links-external flex ftall mobile_hide">
+			<h3>Follow Me</h3>
+			<div class="flex fflat">
+				<a href="https://www.youtube.com/@thomaspark2005" target="_blank"><img src="images/youtube-logo.svg"
+						alt="Youtube logo"></a>
+				<a href="https://github.com/thomaspark2005" target="_blank"><img src="images/github-logo.svg"
+						alt="Github logo"></a>
+			</div>
+		</div>
+	</div>
+	<div class="flex fflat copyright-block">
+		<p>© 2026 Thomas Park</p>
+		<a href="changelog.html">Changelog</a>
+	</div>
+
+	<!-- Script for interactive elements -->
+	<script src="scripts/main-interactives.js" defer></script>
+</body>
+
+</html>

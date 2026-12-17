@@ -412,7 +412,7 @@ div#filter-menu div.flex {
     flex-direction: row-reverse;
     justify-content: flex-start;
     gap: 2.5%;
-    height: 250px;
+    height: 300px;
 }
 
 /* special rule for text container in list mode */
@@ -575,9 +575,15 @@ ul li,
     margin: 20px 0px 20px 0px;
 }
 
+.two-images.please-center {
+    align-items: center;
+}
+
 .two-images div {
     max-width: 47.5%;
+    min-width: 45%;
     align-items: center;
+    justify-content: center;
 }
 
 .three-images div {
@@ -647,6 +653,29 @@ p.center-text {
     align-items: center;
     margin: 20px 0px 20px 0px;
     gap: 5%;
+}
+
+/* Tables */
+
+.table-johnny table,
+.table-johnny th,
+.table-johnny td {
+    border: 4px solid black;
+    border-collapse: collapse;
+}
+
+.table-johnny {
+    align-items: center;
+}
+
+.table-johnny table {
+    max-width: 80%;
+}
+
+.table-johnny th,
+.table-johnny td {
+    text-align: center;
+    padding: 1%;
 }
 
 /* footer */
@@ -912,7 +941,9 @@ p,
 li,
 h1,
 h2,
-h3 {
+h3,
+td,
+th {
     font-family: "Onest", sans-serif;
     color: black;
 }
@@ -940,7 +971,9 @@ h2 {
     margin-bottom: 10px;
 }
 
-p {
+p,
+td,
+th {
     font-size: 1.2em;
 }
 
@@ -983,7 +1016,9 @@ marquee img {
         font-size: 2em;
     }
 
-    p {
+    p,
+    td,
+    th {
         font-size: 1.5em;
     }
 

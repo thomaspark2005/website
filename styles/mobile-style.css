@@ -268,6 +268,23 @@
         margin-right: 5%;
     }
 
+    /* Table */
+
+    .table-johnny {
+        overflow-x: auto;
+        align-items: flex-start;
+    }
+
+    .table-johnny table {
+        max-width: 100%;
+    }
+
+    .table-johnny th,
+    .table-johnny td {
+        text-align: center;
+        padding: 5px;
+    }
+
     /* Footer */
 
     div.footer {
@@ -333,6 +350,11 @@
 
     p {
         font-size: 1.1em;
+    }
+
+    th,
+    td {
+        font-size: 1em;
     }
 
     li {
