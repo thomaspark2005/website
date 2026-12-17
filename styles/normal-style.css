@@ -223,6 +223,11 @@ div.changelog * {
     max-width: 65ch;
 }
 
+.home-bio-buttons {
+    width: 70%;
+    justify-content: space-between;
+}
+
 /* content boxes */
 
 div.small-feature,
@@ -828,19 +833,23 @@ a.button-prev {
 
 /* Button colors */
 
-.red {
+.red,
+a.button1.red {
     background-color: #EF476F;
 }
 
-.green {
+.green,
+a.button1.green {
     background-color: #21A0A0;
 }
 
-.yellow {
+.yellow,
+a.button1.yellow {
     background-color: #FFBC42;
 }
 
-.white {
+.white,
+a.button1.white {
     background-color: white;
 }
 

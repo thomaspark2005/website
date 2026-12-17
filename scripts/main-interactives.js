@@ -115,7 +115,7 @@ function randomlyColor() {
     });
 }
 
-randomlyColor();
+// randomlyColor();
 
 
 // When either email button is pressed, call the email pop up function
